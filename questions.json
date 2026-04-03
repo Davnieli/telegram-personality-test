@@ -1,0 +1,148 @@
+{
+  "instructions": "IPIP-derived Big Five 20-item scale. 4 items per trait. Mix of forward and reverse scored. Likert: 1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree",
+  "traits": ["openness", "conscientiousness", "extraversion", "agreeableness", "neuroticism"],
+  "scale": {
+    "1": "Strongly Disagree",
+    "2": "Disagree",
+    "3": "Neutral",
+    "4": "Agree",
+    "5": "Strongly Agree"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "trait": "openness",
+      "direction": "forward",
+      "text": "I have a vivid imagination."
+    },
+    {
+      "id": 2,
+      "trait": "conscientiousness",
+      "direction": "forward",
+      "text": "I am always prepared."
+    },
+    {
+      "id": 3,
+      "trait": "extraversion",
+      "direction": "forward",
+      "text": "I feel comfortable around people."
+    },
+    {
+      "id": 4,
+      "trait": "agreeableness",
+      "direction": "forward",
+      "text": "I sympathize with others' feelings."
+    },
+    {
+      "id": 5,
+      "trait": "neuroticism",
+      "direction": "forward",
+      "text": "I get stressed out easily."
+    },
+    {
+      "id": 6,
+      "trait": "openness",
+      "direction": "forward",
+      "text": "I am full of ideas."
+    },
+    {
+      "id": 7,
+      "trait": "conscientiousness",
+      "direction": "forward",
+      "text": "I pay attention to details."
+    },
+    {
+      "id": 8,
+      "trait": "extraversion",
+      "direction": "reverse",
+      "text": "I don't talk a lot."
+    },
+    {
+      "id": 9,
+      "trait": "agreeableness",
+      "direction": "forward",
+      "text": "I have a soft heart."
+    },
+    {
+      "id": 10,
+      "trait": "neuroticism",
+      "direction": "forward",
+      "text": "I worry about things."
+    },
+    {
+      "id": 11,
+      "trait": "openness",
+      "direction": "reverse",
+      "text": "I have difficulty understanding abstract ideas."
+    },
+    {
+      "id": 12,
+      "trait": "conscientiousness",
+      "direction": "reverse",
+      "text": "I forget to put things back in their place."
+    },
+    {
+      "id": 13,
+      "trait": "extraversion",
+      "direction": "forward",
+      "text": "I start conversations."
+    },
+    {
+      "id": 14,
+      "trait": "agreeableness",
+      "direction": "reverse",
+      "text": "I am not interested in other people's problems."
+    },
+    {
+      "id": 15,
+      "trait": "neuroticism",
+      "direction": "reverse",
+      "text": "I am relaxed most of the time."
+    },
+    {
+      "id": 16,
+      "trait": "openness",
+      "direction": "reverse",
+      "text": "I am not interested in abstract ideas."
+    },
+    {
+      "id": 17,
+      "trait": "conscientiousness",
+      "direction": "reverse",
+      "text": "I make a mess of things."
+    },
+    {
+      "id": 18,
+      "trait": "extraversion",
+      "direction": "reverse",
+      "text": "I have little to say."
+    },
+    {
+      "id": 19,
+      "trait": "agreeableness",
+      "direction": "reverse",
+      "text": "I insult people."
+    },
+    {
+      "id": 20,
+      "trait": "neuroticism",
+      "direction": "reverse",
+      "text": "I am easily disturbed."
+    }
+  ],
+  "casper_profile": {
+    "openness": 88,
+    "conscientiousness": 72,
+    "extraversion": 50,
+    "agreeableness": 75,
+    "neuroticism": 20,
+    "source": "Derived from SOUL.md and IDENTITY.md"
+  },
+  "compatibility_weights": {
+    "openness": 0.15,
+    "conscientiousness": 0.25,
+    "extraversion": 0.20,
+    "agreeableness": 0.20,
+    "neuroticism": 0.20
+  }
+}
